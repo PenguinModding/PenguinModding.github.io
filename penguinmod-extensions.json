@@ -23,6 +23,7 @@
     "WebRTC",
     "PenguinHook",
     "Number Utilities",
+    "Spritesheeter",
     "Big Decimal",
     "Date Format",
     "Yet Another String Extension",
@@ -103,6 +104,7 @@
     "https://extensions.penguinmod.com/extensions/MikeDev101/webrtc.js",
     "https://extensions.penguinmod.com/extensions/MubiLop/penguinhook.js",
     "https://extensions.penguinmod.com/extensions/MubiLop/numutils.js",
+    "https://extensions.penguinmod.com/extensions/MubiLop/spritesheeter.js",
     "https://extensions.penguinmod.com/extensions/qxsck/big-decimal.js",
     "https://extensions.penguinmod.com/extensions/ddededodediamante/dateFormatV2.js",
     "https://extensions.penguinmod.com/extensions/DogeisCut/YetAnotherStringExtension.js",
@@ -183,6 +185,7 @@
     "https://extensions.penguinmod.com/images/MikeDev101/webrtc.svg",
     "https://extensions.penguinmod.com/images/MubiLop/penguinhook.avif",
     "https://extensions.penguinmod.com/images/MubiLop/numutils.avif",
+    "https://extensions.penguinmod.com/images/MubiLop/spritesheeter.avif",
     "https://extensions.penguinmod.com/images/qxsck/big-decimal.svg",
     "https://extensions.penguinmod.com/images/ddededodediamante/dateFormat.svg",
     "https://extensions.penguinmod.com/images/DogeisCut/YetAnotherStringExtension.svg",
@@ -239,5 +242,7 @@
     "https://extensions.penguinmod.com/images/Gen1x/betterstorage.avif",
     "https://extensions.penguinmod.com/images/Gen1x/mw-placeholder.avif"
   ],
-  "newExtensions": []
+  "newExtensions": [
+    "Spritesheeter"
+  ]
 }

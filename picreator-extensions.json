@@ -14,9 +14,5 @@
     "https://picreatoragain.github.io/piextensions.github.io/brainfuck.png",
     "https://picreatoragain.github.io/piextensions.github.io/pidospro.png"
   ],
-  "newExtensions": [
-    "Temporary Lists",
-    "BrainFuck Extension",
-    "PiDos Proprietary Tools"
-  ]
+  "newExtensions": []
 }

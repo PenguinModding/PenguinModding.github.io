@@ -1,28 +1,26 @@
 {
   "lastCheckedAt": "2026-11-13T08:09:26.403Z",
-  "lastAttemptAt": "2026-11-13T08:09:26.403Z",
+  "lastAttemptAt": "2026-11-28T13:08:19.353Z",
   "intervalDays": 15,
   "report": [
     {
       "id": "penguinmod",
       "status": "ok",
-      "count": 78,
-      "new": 0,
+      "count": 79,
+      "new": 1,
       "file": "penguinmod-extensions.json"
     },
     {
       "id": "turbowarp",
       "status": "ok",
-      "count": 104,
-      "new": 0,
+      "count": 106,
+      "new": 4,
       "file": "turbowarp-extensions.json"
     },
     {
       "id": "sharkpool",
-      "status": "ok",
-      "count": 68,
-      "new": 0,
-      "file": "sharkpool-extensions.json"
+      "status": "error",
+      "error": "Error: HTTP 402"
     },
     {
       "id": "godslayer",
@@ -62,8 +60,8 @@
     {
       "id": "cst",
       "status": "ok",
-      "count": 9,
-      "new": 0,
+      "count": 8,
+      "new": 1,
       "file": "cst-extensions.json"
     },
     {
@@ -96,10 +94,8 @@
     },
     {
       "id": "dinosaurmod",
-      "status": "ok",
-      "count": 9,
-      "new": 0,
-      "file": "dinosaurmod-extensions.json"
+      "status": "error",
+      "error": "Error: Could not isolate DashBlocks website extensions array"
     },
     {
       "id": "electramod",
@@ -156,6 +152,20 @@
       "count": 1,
       "new": 0,
       "file": "tutelmod-extensions.json"
+    },
+    {
+      "id": "dashblocks",
+      "status": "ok",
+      "count": 16,
+      "new": 0,
+      "file": "dashblocks-extensions.json"
+    },
+    {
+      "id": "picreator",
+      "status": "ok",
+      "count": 3,
+      "new": 0,
+      "file": "picreator-extensions.json"
     },
     {
       "id": "tringlyman",

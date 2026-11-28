@@ -2,7 +2,6 @@
   "names": [
     "Text",
     "Zip",
-    "Images",
     "Extendable Blocks",
     "Extendable Blocks (Compiled)",
     "CST 3D",
@@ -13,8 +12,7 @@
   "links": [
     "https://extensions.turbowarp.org/text.js",
     "https://extensions.turbowarp.org/CST1229/zip.js",
-    "https://extensions.turbowarp.org/CST1229/images.js",
-    "https://raw.githubusercontent.com/CST1229/turbowarp-extensions/refs/heads/extendable-blocks/extensions/CST1229/extendableblocks.js",
+    "https://extensions.turbowarp.org/CST1229/extendableblocks.js",
     "https://raw.githubusercontent.com/CST1229/turbowarp-extensions/refs/heads/extendable-blocks-compiled/extensions/CST1229/extendableblocks.js",
     "https://raw.githubusercontent.com/CST1229/turbowarp-extensions/3d/extensions/CST1229/3d.js",
     "https://cst1229.eu.org/extensions/multilinetext.js",
@@ -24,13 +22,14 @@
   "thumbnails": [
     "https://extensions.turbowarp.org/images/text.svg",
     "https://extensions.turbowarp.org/images/CST1229/zip.svg",
-    "https://extensions.turbowarp.org/images/CST1229/images.svg",
-    "https://cst1229.eu.org/_app/immutable/assets/extendableBlocks.BMzFvOcp.svg",
+    "https://extensions.turbowarp.org/images/CST1229/extendableblocks.svg",
     "https://cst1229.eu.org/_app/immutable/assets/extendableBlocksCompiled.CTIwYUai.svg",
     "",
     "https://cst1229.eu.org/_app/immutable/assets/multilineText.B-S0qK4H.png",
     "https://cst1229.eu.org/_app/immutable/assets/extendableBlocks2.XTaGctqv.svg",
     "https://cst1229.eu.org/_app/immutable/assets/scratch22.D5zQW6Xk.png"
   ],
-  "newExtensions": []
+  "newExtensions": [
+    "Extendable Blocks"
+  ]
 }

@@ -26,6 +26,7 @@
     "Penplus",
     "Simple3D",
     "Skins",
+    "Particle Engine",
     "SensingPlus",
     "KeySimulation",
     "ClonesPlus",
@@ -80,9 +81,8 @@
     "CanvasEffects",
     "Color Channels",
     "Zip",
-    "Images",
+    "Extendableblocks",
     "LZ String",
-    "RxFS2",
     "Sgrab",
     "Graphics2d",
     "More Comparisons",
@@ -103,6 +103,8 @@
     "Itchio",
     "Gamejolt",
     "NewgroundsIO",
+    "Wikipedia",
+    "MoreRandomness",
     "McUtils"
   ],
   "links": [
@@ -132,6 +134,7 @@
     "https://extensions.turbowarp.org/penplus.js",
     "https://extensions.turbowarp.org/Xeltalliv/simple3D.js",
     "https://extensions.turbowarp.org/Lily/Skins.js",
+    "https://extensions.turbowarp.org/SharkPool/Particle-Engine.js",
     "https://extensions.turbowarp.org/obviousAlexC/SensingPlus.js",
     "https://extensions.turbowarp.org/CubesterYT/KeySimulation.js",
     "https://extensions.turbowarp.org/Lily/ClonesPlus.js",
@@ -186,9 +189,8 @@
     "https://extensions.turbowarp.org/TheShovel/CanvasEffects.js",
     "https://extensions.turbowarp.org/Longboost/color_channels.js",
     "https://extensions.turbowarp.org/CST1229/zip.js",
-    "https://extensions.turbowarp.org/CST1229/images.js",
+    "https://extensions.turbowarp.org/CST1229/extendableblocks.js",
     "https://extensions.turbowarp.org/TheShovel/LZ-String.js",
-    "https://extensions.turbowarp.org/0832/rxFS2.js",
     "https://extensions.turbowarp.org/NexusKitten/sgrab.js",
     "https://extensions.turbowarp.org/NOname-awa/graphics2d.js",
     "https://extensions.turbowarp.org/NOname-awa/more-comparisons.js",
@@ -209,6 +211,8 @@
     "https://extensions.turbowarp.org/itchio.js",
     "https://extensions.turbowarp.org/gamejolt.js",
     "https://extensions.turbowarp.org/obviousAlexC/newgroundsIO.js",
+    "https://extensions.turbowarp.org/SamuelLouf/Wikipedia.js",
+    "https://extensions.turbowarp.org/LukeAnimationss/MoreRandomness.js",
     "https://extensions.turbowarp.org/Lily/McUtils.js"
   ],
   "thumbnails": [
@@ -238,6 +242,7 @@
     "https://extensions.turbowarp.org/images/penplus.svg",
     "https://extensions.turbowarp.org/images/Xeltalliv/simple3D.png",
     "https://extensions.turbowarp.org/images/Lily/Skins.svg",
+    "https://extensions.turbowarp.org/images/SharkPool/Particle-Engine.svg",
     "https://extensions.turbowarp.org/images/obviousAlexC/SensingPlus.svg",
     "https://extensions.turbowarp.org/images/CubesterYT/KeySimulation.svg",
     "https://extensions.turbowarp.org/images/Lily/ClonesPlus.svg",
@@ -292,9 +297,8 @@
     "https://extensions.turbowarp.org/images/TheShovel/CanvasEffects.svg",
     "https://extensions.turbowarp.org/images/Longboost/color_channels.svg",
     "https://extensions.turbowarp.org/images/CST1229/zip.svg",
-    "https://extensions.turbowarp.org/images/CST1229/images.svg",
+    "https://extensions.turbowarp.org/images/CST1229/extendableblocks.svg",
     "https://extensions.turbowarp.org/images/TheShovel/LZ-String.svg",
-    "https://extensions.turbowarp.org/images/0832/rxFS2.svg",
     "https://extensions.turbowarp.org/images/NexusKitten/sgrab.svg",
     "https://extensions.turbowarp.org/images/NOname-awa/graphics2d.svg",
     "https://extensions.turbowarp.org/images/NOname-awa/more-comparisons.svg",
@@ -315,7 +319,14 @@
     "https://extensions.turbowarp.org/images/itchio.svg",
     "https://extensions.turbowarp.org/images/gamejolt.png",
     "https://extensions.turbowarp.org/images/obviousAlexC/newgroundsIO.svg",
+    "https://extensions.turbowarp.org/images/SamuelLouf/Wikipedia.svg",
+    "https://extensions.turbowarp.org/images/LukeAnimationss/MoreRandomness.png",
     "https://extensions.turbowarp.org/images/Lily/McUtils.png"
   ],
-  "newExtensions": []
+  "newExtensions": [
+    "Particle Engine",
+    "Extendableblocks",
+    "Wikipedia",
+    "MoreRandomness"
+  ]
 }
