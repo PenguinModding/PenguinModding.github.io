@@ -323,10 +323,5 @@
     "https://extensions.turbowarp.org/images/LukeAnimationss/MoreRandomness.png",
     "https://extensions.turbowarp.org/images/Lily/McUtils.png"
   ],
-  "newExtensions": [
-    "Particle Engine",
-    "Extendableblocks",
-    "Wikipedia",
-    "MoreRandomness"
-  ]
+  "newExtensions": []
 }

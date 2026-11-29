@@ -1,20 +1,20 @@
 {
   "lastCheckedAt": "2026-11-13T08:09:26.403Z",
-  "lastAttemptAt": "2026-11-28T13:08:19.353Z",
+  "lastAttemptAt": "2026-11-29T13:28:44.477Z",
   "intervalDays": 15,
   "report": [
     {
       "id": "penguinmod",
       "status": "ok",
       "count": 79,
-      "new": 1,
+      "new": 0,
       "file": "penguinmod-extensions.json"
     },
     {
       "id": "turbowarp",
       "status": "ok",
       "count": 106,
-      "new": 4,
+      "new": 0,
       "file": "turbowarp-extensions.json"
     },
     {
@@ -61,7 +61,7 @@
       "id": "cst",
       "status": "ok",
       "count": 8,
-      "new": 1,
+      "new": 0,
       "file": "cst-extensions.json"
     },
     {
