@@ -73,6 +73,7 @@
     "ODE",
     "TurboSynth",
     "Libxmp",
+    "WebAssembly",
     "PenguinAI",
     "Block AI",
     "Format Numbers",
@@ -154,6 +155,7 @@
     "https://extensions.penguinmod.com/extensions/NishiOwO/ode.js",
     "https://extensions.penguinmod.com/extensions/NishiOwO/turbosynth.js",
     "https://extensions.penguinmod.com/extensions/NishiOwO/libxmp.js",
+    "https://extensions.penguinmod.com/extensions/AndrewGaming587/agWASM.js",
     "https://extensions.penguinmod.com/extensions/MubiLop/penguingpt.js",
     "https://extensions.penguinmod.com/extensions/TheShovel/blockAI.js",
     "https://extensions.penguinmod.com/extensions/DogeisCut/FormatNumbers.js",
@@ -235,6 +237,7 @@
     "https://extensions.penguinmod.com/images/NishiOwO/ode.svg",
     "https://extensions.penguinmod.com/images/NishiOwO/turbosynth.svg",
     "https://extensions.penguinmod.com/images/NishiOwO/libxmp.svg",
+    "https://extensions.penguinmod.com/images/AndrewGaming587/agWASM.svg",
     "https://extensions.penguinmod.com/images/MubiLop/penguingpt.avif",
     "https://extensions.penguinmod.com/images/TheShovel/thumbnail-blockAI.avif",
     "https://extensions.penguinmod.com/images/DogeisCut/FormatNumbers.avif",
@@ -242,5 +245,7 @@
     "https://extensions.penguinmod.com/images/Gen1x/betterstorage.avif",
     "https://extensions.penguinmod.com/images/Gen1x/mw-placeholder.avif"
   ],
-  "newExtensions": []
+  "newExtensions": [
+    "WebAssembly"
+  ]
 }

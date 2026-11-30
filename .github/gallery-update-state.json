@@ -1,13 +1,13 @@
 {
   "lastCheckedAt": "2026-11-13T08:09:26.403Z",
-  "lastAttemptAt": "2026-11-29T13:28:44.477Z",
+  "lastAttemptAt": "2026-11-30T15:36:45.134Z",
   "intervalDays": 15,
   "report": [
     {
       "id": "penguinmod",
       "status": "ok",
-      "count": 79,
-      "new": 0,
+      "count": 80,
+      "new": 1,
       "file": "penguinmod-extensions.json"
     },
     {
