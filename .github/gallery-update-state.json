@@ -1,6 +1,6 @@
 {
   "lastCheckedAt": "2026-11-13T08:09:26.403Z",
-  "lastAttemptAt": "2026-12-03T03:55:00.376Z",
+  "lastAttemptAt": "2026-12-04T05:17:42.758Z",
   "intervalDays": 15,
   "report": [
     {
@@ -155,10 +155,8 @@
     },
     {
       "id": "dashblocks",
-      "status": "ok",
-      "count": 16,
-      "new": 0,
-      "file": "dashblocks-extensions.json"
+      "status": "error",
+      "error": "Error: DashBlocks displayed array returned 15 entries; expected 16. Existing JSON left untouched."
     },
     {
       "id": "picreator",
