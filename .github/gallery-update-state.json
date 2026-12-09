@@ -1,6 +1,6 @@
 {
   "lastCheckedAt": "2026-11-13T08:09:26.403Z",
-  "lastAttemptAt": "2026-12-08T15:35:34.396Z",
+  "lastAttemptAt": "2026-12-09T17:58:33.236Z",
   "intervalDays": 15,
   "report": [
     {
@@ -99,10 +99,8 @@
     },
     {
       "id": "electramod",
-      "status": "ok",
-      "count": 9,
-      "new": 0,
-      "file": "electramod-extensions.json"
+      "status": "error",
+      "error": "Error: HTTP 402"
     },
     {
       "id": "mgik",
@@ -156,7 +154,7 @@
     {
       "id": "dashblocks",
       "status": "error",
-      "error": "TimeoutError: The operation was aborted due to timeout"
+      "error": "Error: DashBlocks displayed array returned 15 entries; expected 16. Existing JSON left untouched."
     },
     {
       "id": "picreator",
