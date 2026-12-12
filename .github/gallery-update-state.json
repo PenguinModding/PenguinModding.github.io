@@ -1,6 +1,6 @@
 {
   "lastCheckedAt": "2026-11-13T08:09:26.403Z",
-  "lastAttemptAt": "2026-12-11T20:58:59.369Z",
+  "lastAttemptAt": "2026-12-12T19:44:51.897Z",
   "intervalDays": 15,
   "report": [
     {
@@ -111,10 +111,8 @@
     },
     {
       "id": "skybuilder",
-      "status": "ok",
-      "count": 3,
-      "new": 0,
-      "file": "skybuilder-extensions.json"
+      "status": "error",
+      "error": "Error: HTTP 404"
     },
     {
       "id": "m0v0",
