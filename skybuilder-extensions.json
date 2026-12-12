@@ -5,14 +5,14 @@
     "SK17"
   ],
   "links": [
-    "https://skybuilder-extensions.vercel.app/extensions/GeometryDashTools.js",
-    "https://skybuilder-extensions.vercel.app/extensions/Sparrow.js",
-    "https://skybuilder-extensions.vercel.app/extensions/SK17.js"
+    "https://extensions.skybuilder1717.ru/extensions/GeometryDashTools.js",
+    "https://extensions.skybuilder1717.ru/extensions/Sparrow.js",
+    "https://extensions.skybuilder1717.ru/extensions/SK17.js"
   ],
   "thumbnails": [
-    "https://skybuilder-extensions.vercel.app/static/extensions/GeometryDashTools.png",
-    "https://skybuilder-extensions.vercel.app/static/extensions/Sparrow.svg",
-    "https://skybuilder-extensions.vercel.app/static/extensions/SK17.svg"
+    "https://extensions.skybuilder1717.ru/static/extensions/GeometryDashTools.png",
+    "https://extensions.skybuilder1717.ru/static/extensions/Sparrow.svg",
+    "https://extensions.skybuilder1717.ru/static/extensions/SK17.svg"
   ],
   "newExtensions": []
 }
