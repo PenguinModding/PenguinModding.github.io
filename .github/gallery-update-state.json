@@ -1,6 +1,6 @@
 {
   "lastCheckedAt": "2026-11-13T08:09:26.403Z",
-  "lastAttemptAt": "2026-12-16T00:27:44.751Z",
+  "lastAttemptAt": "2026-12-16T15:27:24.991Z",
   "intervalDays": 15,
   "report": [
     {
@@ -152,7 +152,7 @@
     {
       "id": "dashblocks",
       "status": "error",
-      "error": "Error: DashBlocks displayed array returned 15 entries; expected 16. Existing JSON left untouched."
+      "error": "TimeoutError: The operation was aborted due to timeout"
     },
     {
       "id": "picreator",
