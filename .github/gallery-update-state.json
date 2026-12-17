@@ -1,6 +1,6 @@
 {
   "lastCheckedAt": "2026-11-13T08:09:26.403Z",
-  "lastAttemptAt": "2026-12-16T15:27:24.991Z",
+  "lastAttemptAt": "2026-12-17T11:00:28.615Z",
   "intervalDays": 15,
   "report": [
     {
@@ -123,10 +123,8 @@
     },
     {
       "id": "goofywarp",
-      "status": "ok",
-      "count": 97,
-      "new": 0,
-      "file": "goofywarp-extensions.json"
+      "status": "error",
+      "error": "Error: GoofyWarp image index HTTP 403"
     },
     {
       "id": "alejo",
