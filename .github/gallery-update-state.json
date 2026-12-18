@@ -1,6 +1,6 @@
 {
   "lastCheckedAt": "2026-11-13T08:09:26.403Z",
-  "lastAttemptAt": "2026-12-17T11:00:28.615Z",
+  "lastAttemptAt": "2026-12-18T10:37:07.284Z",
   "intervalDays": 15,
   "report": [
     {
@@ -19,8 +19,10 @@
     },
     {
       "id": "sharkpool",
-      "status": "error",
-      "error": "Error: HTTP 402"
+      "status": "ok",
+      "count": 68,
+      "new": 0,
+      "file": "sharkpool-extensions.json"
     },
     {
       "id": "godslayer",
@@ -123,8 +125,10 @@
     },
     {
       "id": "goofywarp",
-      "status": "error",
-      "error": "Error: GoofyWarp image index HTTP 403"
+      "status": "ok",
+      "count": 97,
+      "new": 0,
+      "file": "goofywarp-extensions.json"
     },
     {
       "id": "alejo",
@@ -150,7 +154,7 @@
     {
       "id": "dashblocks",
       "status": "error",
-      "error": "TimeoutError: The operation was aborted due to timeout"
+      "error": "Error: DashBlocks displayed array returned 15 entries; expected 16. Existing JSON left untouched."
     },
     {
       "id": "picreator",
