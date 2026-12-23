@@ -1,6 +1,6 @@
 {
   "lastCheckedAt": "2026-11-13T08:09:26.403Z",
-  "lastAttemptAt": "2026-12-22T11:43:09.189Z",
+  "lastAttemptAt": "2026-12-23T11:34:12.271Z",
   "intervalDays": 15,
   "report": [
     {
@@ -26,8 +26,10 @@
     },
     {
       "id": "godslayer",
-      "status": "error",
-      "error": "Error: HTTP 403"
+      "status": "ok",
+      "count": 7,
+      "new": 0,
+      "file": "godslayer-extensions.json"
     },
     {
       "id": "ziplox",
