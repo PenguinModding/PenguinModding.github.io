@@ -6,9 +6,9 @@
     "Discord Webhook API",
     "Pathfinding",
     "Wheel Scroll",
+    "Scoped Variables",
     "Maps",
     "Targets",
-    "Modals",
     "MediaRecorder",
     "Arduino ULTIMATE",
     "Notification",
@@ -24,9 +24,9 @@
     "https://dashblocks.org/extensions/static/extensions/damir2809/DiscordWebhookAPI.js",
     "https://dashblocks.org/extensions/static/extensions/Den4ik-12/Pathfinding.js",
     "https://dashblocks.org/extensions/static/extensions/Den4ik-12/WheelScroll.js",
+    "https://dashblocks.org/extensions/static/extensions/Den4ik-12/ScopedVariables.js",
     "https://dashblocks.org/extensions/static/extensions/Den4ik-12/Maps.js",
     "https://dashblocks.org/extensions/static/extensions/Den4ik-12/Targets.js",
-    "https://dashblocks.org/extensions/static/extensions/scratch_craft_2/Modals.js",
     "https://dashblocks.org/extensions/static/extensions/scratch_craft_2/MediaRecorder.js",
     "https://dashblocks.org/extensions/static/extensions/scratch_craft_2/ArduinoULTIMATE.js",
     "https://dashblocks.org/extensions/static/extensions/shilenin/Notification.js",
@@ -42,17 +42,19 @@
     "https://raw.githubusercontent.com/DashBlocks/extensions/develop/images/unknown.svg",
     "https://raw.githubusercontent.com/DashBlocks/extensions/develop/images/Den4ik-12/Pathfinding.svg",
     "https://raw.githubusercontent.com/DashBlocks/extensions/develop/images/Den4ik-12/WheelScroll.svg",
+    "https://raw.githubusercontent.com/DashBlocks/extensions/develop/images/unknown.svg",
     "https://raw.githubusercontent.com/DashBlocks/extensions/develop/images/Den4ik-12/Maps.svg",
     "https://raw.githubusercontent.com/DashBlocks/extensions/develop/images/Den4ik-12/Targets.svg",
-    "https://raw.githubusercontent.com/DashBlocks/extensions/develop/images/scratch_craft_2/Modals.png",
     "https://raw.githubusercontent.com/DashBlocks/extensions/develop/images/unknown.svg",
     "https://raw.githubusercontent.com/DashBlocks/extensions/develop/images/unknown.svg",
-    "https://raw.githubusercontent.com/DashBlocks/extensions/develop/images/shilenin/Notification.svg",
+    "https://raw.githubusercontent.com/DashBlocks/extensions/develop/images/unknown.svg",
     "https://raw.githubusercontent.com/Mirazstudio-offical/Dash_code_cleaner_extension/refs/heads/main/logo.svg",
     "https://raw.githubusercontent.com/DashBlocks/extensions/develop/images/shaman2016/JavaScriptRunner.svg",
     "https://raw.githubusercontent.com/DashBlocks/extensions/develop/images/unknown.svg",
-    "https://raw.githubusercontent.com/DashBlocks/extensions/develop/images/QBacks/AutoSave.svg"
+    "https://raw.githubusercontent.com/DashBlocks/extensions/develop/images/unknown.svg"
   ],
-  "newExtensions": [],
+  "newExtensions": [
+    "Scoped Variables"
+  ],
   "compatibilityNote": "Some extensions may only work in Dash. They may rely on Arrays or Objects, generator functions as custom-type serializers/deserializers, or newer Cast/Patcher API methods."
 }
