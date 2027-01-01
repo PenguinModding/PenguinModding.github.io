@@ -1,6 +1,6 @@
 {
   "lastCheckedAt": "2026-11-13T08:09:26.403Z",
-  "lastAttemptAt": "2026-12-31T12:25:30.620Z",
+  "lastAttemptAt": "2027-01-01T12:53:51.654Z",
   "intervalDays": 15,
   "report": [
     {
@@ -155,7 +155,7 @@
       "id": "dashblocks",
       "status": "ok",
       "count": 16,
-      "new": 1,
+      "new": 0,
       "file": "dashblocks-extensions.json"
     },
     {

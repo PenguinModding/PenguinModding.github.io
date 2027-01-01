@@ -53,8 +53,6 @@
     "https://raw.githubusercontent.com/DashBlocks/extensions/develop/images/unknown.svg",
     "https://raw.githubusercontent.com/DashBlocks/extensions/develop/images/unknown.svg"
   ],
-  "newExtensions": [
-    "Scoped Variables"
-  ],
+  "newExtensions": [],
   "compatibilityNote": "Some extensions may only work in Dash. They may rely on Arrays or Objects, generator functions as custom-type serializers/deserializers, or newer Cast/Patcher API methods."
 }
