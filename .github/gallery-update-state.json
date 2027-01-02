@@ -1,6 +1,6 @@
 {
   "lastCheckedAt": "2026-11-13T08:09:26.403Z",
-  "lastAttemptAt": "2027-01-01T12:53:51.654Z",
+  "lastAttemptAt": "2027-01-02T11:34:08.581Z",
   "intervalDays": 15,
   "report": [
     {
@@ -125,10 +125,8 @@
     },
     {
       "id": "goofywarp",
-      "status": "ok",
-      "count": 97,
-      "new": 0,
-      "file": "goofywarp-extensions.json"
+      "status": "error",
+      "error": "Error: GoofyWarp image index HTTP 403"
     },
     {
       "id": "alejo",
@@ -153,10 +151,8 @@
     },
     {
       "id": "dashblocks",
-      "status": "ok",
-      "count": 16,
-      "new": 0,
-      "file": "dashblocks-extensions.json"
+      "status": "error",
+      "error": "TypeError: fetch failed"
     },
     {
       "id": "picreator",
